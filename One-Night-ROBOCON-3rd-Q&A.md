@@ -1,6 +1,6 @@
-Welcome to the onigiri_war wiki!
+# One Night ROBOCON 3rd Q&A
+**最新のものではありません｡ 2017年3月に開催した第3回大会のQAです｡**
 
-# Q&A
 参加者のみなさんからのQAのまとめ
 ## QA 1
 ### Q
