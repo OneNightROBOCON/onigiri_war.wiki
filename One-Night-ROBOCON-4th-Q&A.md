@@ -1,4 +1,3 @@
-# One Night ROBOCON 4th Q&A
 参加者のみなさんからのQAのまとめ
 ## No.1
 ### Q
