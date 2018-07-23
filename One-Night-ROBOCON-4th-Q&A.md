@@ -14,6 +14,18 @@ Ros kinetic にしたがって2.7系で開発しています。
 Gazebo上でのシミュレーション動作で、
 SLAMにより、あらかじめ自力作成することはかまいません。
 
+## No.3
+### Q
+外部ライブラリは使用してよいか？
+### A
+競技開催日までに以下のフォームに申請お願いいたします。
+https://github.com/OneNightROBOCON/onigiri_war/issues/48
+
+## No.3
+### Q
+相手ロボット情報をsubscribeして良いか？
+### A
+ルール違反といたします。
 
 # QA template
 ## No.X
