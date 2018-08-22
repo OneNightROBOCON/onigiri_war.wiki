@@ -100,12 +100,27 @@ ex)  1分30秒で一本負け > 1分で一本負け
 ## 開始シーケンス
 審判、フィールド、ロボットの起動後にロボットの走行を行う。
 試合時間の計測はロボットの走行時にスタートする。
+launchファイルは`your_onigiri.launch`のみを修正可能とする｡
+`onigiri_setup_sim.launch`, `sim_robot_run.launch`等の運営の用意したファイルの変更は禁止とする｡
+走行に必要なノードはすべて`your_onigiri.launch`で起動するように設定すること｡
+
+予選の起動方法
 ```
 # 審判、フィールド、ロボットの起動
 bash scripts/sim_with_judge.sh
 # ロボットの走行
 bash scripts/start.sh
 ```
+
+決勝は2台同時に別々のプログラムを動作させるため
+選択した2チームの`your_onigiri.launch`を起動する決勝用のスクリプトを用いる
+`bash scripts/start.sh`,`onigiri_setup_sim.launch`, `sim_robot_run.launch`
+は別リポジトリのものを実行する可能性があるためこれらに変更が加えられていると正常に動作しない可能性がある｡
+ご注意ください｡
+
+決勝用のソースコードダウンロード､試合実行スクリプトを下記にあります｡(微修正する可能性あり)
+https://gist.github.com/dashimaki360/a25064c740b487a743d533422aa286ea
+
 
 
 
